@@ -1,0 +1,4 @@
+1) Install Python 3
+2) Open terminal in this folder
+3) Run: python main.py
+4) Select exercise 1-8; select 0 to exit
